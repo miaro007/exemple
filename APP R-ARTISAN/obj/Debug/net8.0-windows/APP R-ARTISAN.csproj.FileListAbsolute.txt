@@ -1,0 +1,96 @@
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\APP R-ARTISAN.exe
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\APP R-ARTISAN.deps.json
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\APP R-ARTISAN.runtimeconfig.json
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\APP R-ARTISAN.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\APP R-ARTISAN.pdb
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Guna.Charts.WinForms.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Guna.UI2.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Components.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Components.Forms.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Components.Web.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Metadata.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.JSInterop.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PdfSharp-gdi.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PdfSharp.BarCodes-gdi.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PdfSharp.Charting-gdi.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PdfSharp.Cryptography.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PdfSharp.Quality-gdi.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PdfSharp.Shared.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PdfSharp.Snippets-gdi.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PdfSharp.System.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\PieChart.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\System.Management.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-ARTISAN.csproj.AssemblyReference.cache
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.acceuil.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.ajoutartisan.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.exemple.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.Form1.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.ListeArtisan.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.LOGIN.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.Properties.Resources.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.StatistiqueForm.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-ARTISAN.csproj.GenerateResource.cache
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-ARTISAN.GeneratedMSBuildEditorConfig.editorconfig
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-ARTISAN.AssemblyInfoInputs.cache
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-ARTISAN.AssemblyInfo.cs
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-ARTISAN.csproj.CoreCompileInputs.cache
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-AR.D8B47131.Up2Date
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-ARTISAN.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\refint\APP R-ARTISAN.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-ARTISAN.pdb
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP R-ARTISAN.genruntimeconfig.cache
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\ref\APP R-ARTISAN.dll
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.fichenationnalajout.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\obj\Debug\net8.0-windows\APP_R_ARTISAN.ajoutnationnal.resources
+D:\TP L2\tp csharp\APP R-ARTISAN\APP R-ARTISAN\bin\Debug\net8.0-windows\APP R-ARTISAN.dll.config
